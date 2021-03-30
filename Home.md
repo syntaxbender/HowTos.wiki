@@ -1,1 +1,17 @@
 Welcome to the HowTos wiki!
+
+* [How to setup LAMP on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-setup-LAMP-on-Ubuntu-18.04-LTS)
+* [Clean Install Ubuntu 18.04 LTS on ZFS mirror as root filesystem](https://github.com/jbilander/HowTos/wiki/Clean-Install-Ubuntu-18.04-LTS-on-ZFS-mirror-as-root-filesystem)
+* [How to change timezone on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-change-timezone-on-Ubuntu-18.04-LTS)
+* [How to install and configure MySQL on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-install-and-configure-MySQL-on-Ubuntu-18.04-LTS)
+* [How to install Apache and configure virtualhosts with http and https on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-install-Apache-and-configure-virtualhosts-with-http-and-https-on-Ubuntu-18.04-LTS)
+* [How to mod and install a router into your 1U server accessing IPMI through VPN](https://github.com/jbilander/HowTos/wiki/How-to-mod-and-install-a-router-into-your-1U-server-accessing-IPMI-through-VPN)
+* [How to set up Uncomplicated Firewall (UFW) on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-set-up-Uncomplicated-Firewall-(UFW)-on-Ubuntu-18.04-LTS)
+* [Install and enable PHP for Apache on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/Install-and-enable-PHP-for-Apache-on-Ubuntu-18.04-LTS)
+* [Setting up Git over https with Apache on Ubuntu Server 18.04 LTS](https://github.com/jbilander/HowTos/wiki/Setting-up-Git-over-https-with-Apache-on-Ubuntu-Server-18.04-LTS)
+* [How to setup Tomcat 9 on Java OpenJDK 11 and Apache proxy_ajp on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-setup-Tomcat-9-on-Java-OpenJDK-11-and-Apache-proxy_ajp-on-Ubuntu-18.04-LTS)
+* [HelloWorld from Java jsp with OpenJDK 11 packaged Maven war and deploy on Tomcat 9](https://github.com/jbilander/HowTos/wiki/HelloWorld-from-Java-jsp-with-OpenJDK-11-packaged-Maven-war-and-deploy-on-Tomcat-9)
+* [How to split and get both RGBHV and RGBS video output from your Amiga simultanously](https://github.com/jbilander/HowTos/wiki/How-to-split-and-get-both-RGBHV-and-RGBS-video-output-from-your-Amiga-simultanously)
+* [How to fix and use a 3V lithium coin cell battery with an old A501 Amiga expansion memory](https://github.com/jbilander/HowTos/wiki/How-to-fix-and-use-a-3V-lithium-coin-cell-battery-with-an-old-A501-Amiga-expansion-memory)
+* [Howto mod an Amiga 500 Rev8A motherboard to a fully fledged Amiga 500+](https://github.com/jbilander/HowTos/wiki/Howto-mod-an-Amiga-500-Rev8A-motherboard-to-a-fully-fledged-Amiga-500-Plus)
+* [How to make your own Amiga db23 to vga adapter](https://github.com/jbilander/HowTos/wiki/How-to-make-your-own-Amiga-db23-to-vga-adapter)
